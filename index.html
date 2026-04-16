@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quán Ăn Ngon - Đặc Sản Lòng Se Điếu</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Lexend', sans-serif; background-color: #f8f9fa; scroll-behavior: smooth; }
+        .hero-section { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070') center/cover; 
+            color: white; padding: 120px 0; text-align: center; 
+        }
+        .food-card { 
+            border: none; border-radius: 20px; transition: all 0.3s ease; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05); overflow: hidden; height: 100%; background: #fff;
+        }
+        .food-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.15); }
+        .food-img { height: 220px; object-fit: cover; width: 100%; border-bottom: 3px solid #ff4757; }
+        .price { color: #d9534f; font-weight: 700; font-size: 1.25rem; margin: 10px 0; }
+        .btn-order { 
+            background-color: #ff4757; color: white; border-radius: 30px; 
+            padding: 10px 30px; border: none; text-decoration: none; 
+            display: inline-block; font-weight: 500; transition: 0.3s;
+        }
+        .btn-order:hover { background-color: #e84118; color: white; box-shadow: 0 4px 12px rgba(255, 71, 87, 0.4); }
+        #order-section { background: #ffffff; border-radius: 30px; padding: 40px 15px; }
+        footer { margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+<section class="hero-section">
+    <div class="container">
+        <h1 class="display-3 fw-bold">QUÁN ĂN KHÁNH TOÀN</h1>
+        <p class="lead fs-4">Đặc sản Lòng Se Điếu & Các món nhậu tinh hoa</p>
+        <a href="#menu" class="btn btn-danger btn-lg rounded-pill px-5 mt-3 shadow">Xem Thực Đơn Ngay</a>
+    </div>
+</section>
+
+<div class="container my-5" id="menu">
+    <h2 class="text-center mb-5 fw-bold text-uppercase">Thực Đơn Đặc Sắc</h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="food-card card">
+                <img src="https://www.cleanipedia.com/images/5iwkm8ckyw6v/7DCfaWWT4qOf136zvy1EG4/c2d56ede27eaaff7655d14f261141498/bG9fbmdfeGVfX2llX191XzIud2VicA/600w/%C4%91%C4%A9a-ph%E1%BB%9F-cu%E1%BB%91n-k%C3%A8m-rau-s%E1%BB%91ng-v%C3%A0-%E1%BB%9Bt%2C-%C4%91%C6%B0%E1%BB%A3c-c%E1%BA%A7m-b%E1%BA%B1ng-tay..jpg" class="food-img" alt="Lòng se điếu">
+                <div class="card-body text-center">
+                    <h5 class="fw-bold">Lòng Se Điếu Loại 1</h5>
+                    <p class="text-muted small">Đặc sản trứ danh, giòn ngọt, làm sạch kỹ lưỡng.</p>
+                    <p class="price">250.000đ</p>
+                    <a href="#order-section" class="btn-order">Chọn món</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="food-card card">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500" class="food-img" alt="Sườn nướng">
+                <div class="card-body text-center">
+                    <h5 class="fw-bold">Sườn Nướng Tảng</h5>
+                    <p class="text-muted small">Sườn non tẩm mật ong nướng than hoa.</p>
+                    <p class="price">180.000đ</p>
+                    <a href="#order-section" class="btn-order">Chọn món</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="food-card card">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500" class="food-img" alt="Salad">
+                <div class="card-body text-center">
+                    <h5 class="fw-bold">Nộm Đu Đủ Bò Khô</h5>
+                    <p class="text-muted small">Chua, cay, mặn, ngọt - món khai vị hoàn hảo.</p>
+                    <p class="price">45.000đ</p>
+                    <a href="#order-section" class="btn-order">Chọn món</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="food-card card text-center">
+                <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500" class="food-img" alt="Món ăn">
+                <div class="card-body">
+                    <h5 class="fw-bold">Dồi Trường Hấp Hành</h5>
+                    <p class="text-muted small">Dồi trường tươi giòn hấp cùng hành gừng thơm nức.</p>
+                    <p class="price">120.000đ</p>
+                    <a href="#order-section" class="btn-order">Chọn món</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="food-card card text-center">
+                <img src="https://cdn.tgdd.vn/Files/2021/09/03/1379936/cach-lam-lau-rieu-cua-suon-sun-thom-ngon-hap-dan-cho-ngay-cuoi-tuan-202201100004478124.jpeg" class="food-img" alt="Món ăn">
+                <div class="card-body">
+                    <h5 class="fw-bold">Lẩu Riêu Cua Sườn Sụn</h5>
+                    <p class="text-muted small">Lẩu riêu cua đồng chuẩn vị, nhiều gạch và sườn sụn.</p>
+                    <p class="price">350.000đ</p>
+                    <a href="#order-section" class="btn-order">Chọn món</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="food-card card text-center">
+                <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=500" class="food-img" alt="Món ăn">
+                <div class="card-body">
+                    <h5 class="fw-bold">Gà Chiên Mắm</h5>
+                    <p class="text-muted small">Gà ta thả vườn chiên mắm đậm đà, giòn rụm.</p>
+                    <p class="price">150.000đ</p>
+                    <a href="#order-section" class="btn-order">Chọn món</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section id="order-section" class="container my-5 shadow">
+    <h2 class="text-center mb-4 fw-bold">Thông Tin Đặt Hàng</h2>
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfhqHFVunAPsMtrok0Lrc4DHjaQV8wTTZRlDutMwwQXByjpmg/viewform?embedded=true" width="100%" height="1200" frameborder="0" marginheight="0" marginwidth="0">Đang tải biểu mẫu...</iframe>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-dark text-white text-center py-4">
+    <p class="mb-0">© 2026 Quán Lòng Se Điếu Khánh Toàn. Phục vụ tận tâm.</p>
+    <small class="text-muted">Đại học Đại Nam |  Đặng Khánh Toàn</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
